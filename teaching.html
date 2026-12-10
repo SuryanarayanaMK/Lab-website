@@ -584,6 +584,20 @@
                             <a href="lectures-ASDA/logistic_to_neural_network_xor.ipynb" class="lecture-download" download>Logistic to Neural Network (XOR) Notebook</a>
                         </div>
                     </li>
+                    <li class="lecture-item">
+                        <div class="lecture-info">
+                            <span class="lecture-number">Lecture 19</span>
+                            <span class="lecture-desc">Explains why logistic regression has no closed-form estimator: the score equations &sum;(y<sub>i</sub> &minus; &pi;<sub>i</sub>) = 0 and &sum;x<sub>i</sub>(y<sub>i</sub> &minus; &pi;<sub>i</sub>) = 0 are nonlinear in the parameters, so the cross-entropy loss must be minimized iteratively by gradient descent or Newton&ndash;Raphson/IRLS; separates the fitted probability from the classification decision made by a threshold c, and shows how moving c trades false positives against false negatives; builds the confusion matrix and defines accuracy, sensitivity (recall), specificity, and precision, stressing that accuracy alone hides the competing error types; introduces Poisson regression for count data through the log link log&nbsp;&mu; = &beta;<sub>0</sub> + x<sup>T</sup>&beta;, with a doctor-visits example where e<sup>&beta;<sub>1</sub></sup> multiplies the expected count; and unifies linear, logistic, and Poisson regression as generalized linear models g(&mu;<sub>i</sub>) = &beta;<sub>0</sub> + x<sub>i</sub><sup>T</sup>&beta;.</span>
+                        </div>
+                        <a href="lectures-ASDA/LECTURE-19.pdf" class="lecture-download" target="_blank" rel="noopener">Download PDF</a>
+                    </li>
+                    <li class="lecture-item">
+                        <div class="lecture-info">
+                            <span class="lecture-number">Lecture 20</span>
+                            <span class="lecture-desc">Recalls the bias&ndash;variance trade-off in regression and classification, then contrasts hand-designed features &phi;(x), whose number grows as O(p<sup>2</sup>) already for a quadratic library, with features learned from data; revisits the single sigmoid neuron and its linear decision boundary; constructs XNOR by hand from sigmoid neurons, with hidden units acting as AND and NOR gates and an output unit combining them, so that the problem becomes linearly separable in the hidden-feature space; generalizes to multilayer networks with layer equations z<sup>(&ell;)</sup> = &beta;<sub>0</sub><sup>(&ell;)</sup> + B<sup>(&ell;)</sup>a<sup>(&ell;&minus;1)</sup>, a<sup>(&ell;)</sup> = &sigma;(z<sup>(&ell;)</sup>), worked through a two-hidden-layer example in compact matrix form; proves that without a nonlinear activation (sigmoid, ReLU, tanh) stacked layers collapse to a single affine map; and discusses when learned representations are worth their extra parameters: high-dimensional inputs, interactions that are hard to specify by hand, and enough data.</span>
+                        </div>
+                        <a href="lectures-ASDA/LECTURE-20.pdf" class="lecture-download" target="_blank" rel="noopener">Download PDF</a>
+                    </li>
                 </ul>
             </div>
         </div>
